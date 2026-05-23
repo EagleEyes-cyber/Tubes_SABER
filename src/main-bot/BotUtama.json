@@ -1,0 +1,10 @@
+{
+  "name": "BotUtama",
+  "version": "1.2",
+  "authors": ["JPN, LLM"],
+  "description": "Poros Selaras Fisik - Mengunci total komponen (false) untuk pergerakan satu poros searah.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}

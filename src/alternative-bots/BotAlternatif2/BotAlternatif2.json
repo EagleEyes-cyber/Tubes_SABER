@@ -1,0 +1,10 @@
+{
+  "name": "BotAlternatif2",
+  "version": "1.0",
+  "authors": ["JPN, LLM"],
+  "description": "Menghindari kontak tempur dengan berbalik 180 derajat dari musuh terdekat untuk memaksimalkan poin Survival Score dan Last Survival Bonus.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}

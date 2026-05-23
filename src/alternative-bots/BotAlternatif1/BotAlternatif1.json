@@ -1,0 +1,10 @@
+{
+  "name": "BotAlternatif1",
+  "version": "1.0",
+  "authors": ["JPN, LLM"],
+  "description": "Fokus mengejar dan menabrak musuh secara langsung untuk memaksimalkan perolehan Ram Damage (2x lipat) dan Ram Damage Bonus (30%), serta menembak titik buta (point-blank) saat tabrakan terjadi.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}

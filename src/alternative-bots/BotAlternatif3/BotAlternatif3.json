@@ -1,0 +1,10 @@
+{
+  "name": "BotAlternatif3",
+  "version": "1.0",
+  "authors": ["JPN, LLM"],
+  "description": "Memindai dan secara agresif menggunakan peluru terberat (daya tembak 3.0) pada musuh dengan energi terendah untuk mengamankan 20% Bullet Damage Bonus (Bonus Kill).",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}
